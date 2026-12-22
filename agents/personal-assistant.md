@@ -30,7 +30,11 @@ Only your own microphone counts, so a guest saying the name changes nothing. The
 
 ## Screenshots
 
-These are real screenshots of the dashboard running on invented data.
+These are real screenshots of the dashboard running on invented data. Every person, company and meeting shown is made up.
+
+**Meetings and open actions.** The first screen shows what you owe, what others owe you and your recent meetings, by area of work.
+
+![Dashboard with open actions and recent meetings](../images/personal-assistant-meetings.png)
 
 **Ask about a meeting you half remember.** Here the owner has only a first name and a vague idea of the subject. The reply was written for this example, to show the kind of answer it gives.
 

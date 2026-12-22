@@ -12,10 +12,6 @@ I am a founder, not a career developer. I built these with Claude Code to do rea
 | [Writing agent](agents/writing-agent.md) | Drafts blog and LinkedIn posts from a research library and house style guides | Working, rebuild planned |
 | [Plausible Agentic OS](agents/plausible-agentic-os.md) | A design for running many agents together: one governed brain for every AI agent a company runs | First version built and run, second in design |
 
-![Meeting dashboard of the personal assistant, with invented data](images/personal-assistant-meetings.png)
-
-*The personal assistant's dashboard. Every person, company and meeting shown is invented.*
-
 ## How I build agents
 
 - **Seal first.** Each agent runs Claude Code in its own Docker container. It reaches only the services it needs, through a proxy, and sees only the folders it is given.
